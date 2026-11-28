@@ -669,6 +669,13 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-11-28T21:15+02:00",
+          "price": 1180.0,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "last_seller": "Amazon.eg",
@@ -3978,6 +3985,13 @@
         },
         {
           "ts": "2026-11-28T09:15+02:00",
+          "price": 249.0,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-11-28T21:15+02:00",
           "price": 249.0,
           "sns_price": null,
           "seller": "Amazon.eg",
