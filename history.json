@@ -3948,6 +3948,13 @@
           "sns_price": null,
           "seller": "Souq.Store",
           "status": "ok"
+        },
+        {
+          "ts": "2026-11-29T08:45+02:00",
+          "price": 83270.0,
+          "sns_price": null,
+          "seller": "Souq.Store",
+          "status": "ok"
         }
       ]
     },
