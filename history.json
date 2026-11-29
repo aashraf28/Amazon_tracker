@@ -785,11 +785,11 @@
     "B0DSLS4MN7": {
       "name": "Samsung Galaxy S25 Ultra AI Phone, 256GB Storage, 12GB RAM, Titanium B...",
       "url": "https://www.amazon.eg/-/en/dp/B0DSLS4MN7",
-      "status": "oos",
-      "last_price": 67805.0,
-      "last_seller": "غير متوفر",
+      "status": "ok",
+      "last_price": 51083.79,
+      "last_seller": "Amazon Resale",
       "last_matching_price": 67805.0,
-      "min_price": 57770.0,
+      "min_price": 51083.79,
       "max_price": 67805.0,
       "records": [
         {
@@ -1202,6 +1202,13 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-11-29T03:30+02:00",
+          "price": 51083.79,
+          "sns_price": null,
+          "seller": "Amazon Resale",
+          "status": "ok"
         }
       ],
       "last_sns_price": null,
@@ -2004,11 +2011,11 @@
     "B0GQBNZCFM": {
       "name": "Samsung Galaxy S26 Ultra AI Phone, 256GB Storage, 12GB RAM, Customized...",
       "url": "https://www.amazon.eg/-/en/dp/B0GQBNZCFM",
-      "status": "oos",
-      "last_price": 73200.0,
-      "last_seller": "غير متوفر",
+      "status": "ok",
+      "last_price": 63675.0,
+      "last_seller": "Amazon Resale",
       "last_matching_price": 73200.0,
-      "min_price": 70750.0,
+      "min_price": 63675.0,
       "max_price": 75500.0,
       "records": [
         {
@@ -2237,6 +2244,13 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-11-29T03:30+02:00",
+          "price": 63675.0,
+          "sns_price": null,
+          "seller": "Amazon Resale",
+          "status": "ok"
         }
       ],
       "last_sns_price": null,
@@ -2997,7 +3011,7 @@
       "last_sns_price": null,
       "last_promo_sig": null,
       "last_seller": "Amazon Resale",
-      "last_matching_price": 3602.03,
+      "last_matching_price": 3401.91,
       "min_price": 3357.67,
       "max_price": 4464.0,
       "records": [
@@ -3962,6 +3976,13 @@
         },
         {
           "ts": "2026-11-28T15:30+02:00",
+          "price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-11-29T03:30+02:00",
           "price": null,
           "sns_price": null,
           "seller": "غير متوفر",
