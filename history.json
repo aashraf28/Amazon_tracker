@@ -788,7 +788,7 @@
       "status": "ok",
       "last_price": 51083.79,
       "last_seller": "Amazon Resale",
-      "last_matching_price": 67805.0,
+      "last_matching_price": 51083.79,
       "min_price": 51083.79,
       "max_price": 67805.0,
       "records": [
@@ -2014,7 +2014,7 @@
       "status": "ok",
       "last_price": 63675.0,
       "last_seller": "Amazon Resale",
-      "last_matching_price": 73200.0,
+      "last_matching_price": 63675.0,
       "min_price": 63675.0,
       "max_price": 75500.0,
       "records": [
@@ -3578,6 +3578,13 @@
         },
         {
           "ts": "2026-11-28T15:45+02:00",
+          "price": 7859.0,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-11-29T03:45+02:00",
           "price": 7859.0,
           "sns_price": null,
           "seller": "Amazon.eg",
