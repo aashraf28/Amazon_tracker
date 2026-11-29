@@ -2025,9 +2025,9 @@
     "B0GQBNZCFM": {
       "name": "Samsung Galaxy S26 Ultra AI Phone, 256GB Storage, 12GB RAM, Customized...",
       "url": "https://www.amazon.eg/-/en/dp/B0GQBNZCFM",
-      "status": "ok",
+      "status": "oos",
       "last_price": 63675.0,
-      "last_seller": "Amazon Resale",
+      "last_seller": "غير متوفر",
       "last_matching_price": 63675.0,
       "min_price": 63675.0,
       "max_price": 75500.0,
@@ -2265,6 +2265,13 @@
           "sns_price": null,
           "seller": "Amazon Resale",
           "status": "ok"
+        },
+        {
+          "ts": "2026-11-29T06:30+02:00",
+          "price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "last_sns_price": null,
