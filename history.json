@@ -696,7 +696,8 @@
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 1699.0,
-      "amazon_min_price": 1127.0
+      "amazon_min_price": 1127.0,
+      "resale_active": false
     },
     "B0CH8SQXH6": {
       "name": "Bubblzz Love in Bali Splash",
@@ -789,7 +790,7 @@
       "last_price": 51083.79,
       "last_seller": "غير متوفر",
       "last_matching_price": 51083.79,
-      "min_price": 51083.79,
+      "min_price": 57770.0,
       "max_price": 67805.0,
       "records": [
         {
@@ -1249,7 +1250,11 @@
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 65500.0,
-      "amazon_min_price": 59849.0
+      "amazon_min_price": 59849.0,
+      "resale_min_price": 51083.79,
+      "resale_max_price": 51083.79,
+      "resale_last_price": 51083.79,
+      "resale_active": false
     },
     "B0F87FWH3V": {
       "name": "Imou Smart Lock K1 Golden Door Lock, Security System for Home, Keyless...",
@@ -1441,7 +1446,8 @@
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 8888.0,
-      "amazon_min_price": 6999.0
+      "amazon_min_price": 6999.0,
+      "resale_active": false
     },
     "B0DDJBDJ7T": {
       "name": "UGREEN Wireless Keyboard and Mouse Combo,2.4GHz Ergonomic Keyboard Mou...",
@@ -1794,7 +1800,8 @@
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": null,
-      "amazon_min_price": null
+      "amazon_min_price": null,
+      "resale_active": false
     },
     "B0DZ2G9HZD": {
       "name": "Always, sanitary pad, soft, thick, extra long, heavy flow, 40 pads",
@@ -2064,7 +2071,7 @@
       "last_price": 63675.0,
       "last_seller": "غير متوفر",
       "last_matching_price": 63675.0,
-      "min_price": 63675.0,
+      "min_price": 70750.0,
       "max_price": 75500.0,
       "records": [
         {
@@ -2312,7 +2319,11 @@
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 79300.0,
-      "amazon_min_price": null
+      "amazon_min_price": null,
+      "resale_min_price": 63675.0,
+      "resale_max_price": 63675.0,
+      "resale_last_price": 63675.0,
+      "resale_active": false
     },
     "B0B5XGM32Z": {
       "name": "Nescafe Gold Dark Roast Instant Coffee Jar 190g",
@@ -2929,7 +2940,8 @@
         }
       ],
       "list_price": 999.0,
-      "amazon_min_price": 552.08
+      "amazon_min_price": 552.08,
+      "resale_active": false
     },
     "B08DXRK2H6": {
       "name": "5 Tier Foldable No Assembly Storage Shelves with Wheels 28.3’’15’’63.2...",
@@ -3071,18 +3083,19 @@
         }
       ],
       "list_price": 1689.0,
-      "amazon_min_price": 999.0
+      "amazon_min_price": 999.0,
+      "resale_active": false
     },
     "B0F3JWFL56": {
       "name": "XIAOMI TV Box S 3rd Gen EU – 4K UHD Streaming Media Player, Dolby Atmo...",
       "url": "https://www.amazon.eg/-/en/dp/B0F3JWFL56",
-      "status": "ok",
-      "last_price": 3401.91,
+      "status": "oos",
+      "last_price": 4447.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Amazon Resale",
-      "last_matching_price": 3401.91,
-      "min_price": 3357.67,
+      "last_seller": "غير متوفر",
+      "last_matching_price": 4447.0,
+      "min_price": 4447.0,
       "max_price": 4464.0,
       "records": [
         {
@@ -3388,7 +3401,11 @@
         }
       ],
       "list_price": null,
-      "amazon_min_price": 4447.0
+      "amazon_min_price": 4447.0,
+      "resale_min_price": 3357.67,
+      "resale_max_price": 3602.03,
+      "resale_last_price": 3401.91,
+      "resale_active": true
     },
     "B0GPNS62KQ": {
       "name": "Vacation Arabian Oud Whitening Deodorant 50 ml Combo pack",
@@ -3660,7 +3677,8 @@
           "seller": "Amazon.eg",
           "status": "ok"
         }
-      ]
+      ],
+      "resale_active": false
     },
     "B0DSLVQS5R": {
       "name": "Samsung Galaxy S25 Ultra AI Phone, 1TB Storage, 12GB RAM, Titanium Bla...",
@@ -3963,7 +3981,8 @@
           "seller": "Souq.Store",
           "status": "ok"
         }
-      ]
+      ],
+      "resale_active": false
     },
     "B091NY3ZZP": {
       "name": "Haj Arafa Cardamom Stone - 50 grams",
@@ -4072,7 +4091,8 @@
           "seller": "غير متوفر",
           "status": "oos"
         }
-      ]
+      ],
+      "resale_active": false
     },
     "B0FRN8J85X": {
       "name": "WiWU Wi-G008 Essen 30W GaN Charger Set with USB-C Cable - White",
@@ -4151,7 +4171,8 @@
           "seller": "Amazon.eg",
           "status": "ok"
         }
-      ]
+      ],
+      "resale_active": false
     },
     "B0DG333V2K": {
       "name": "Max Comfort Travel Neck - 1 Piece American Memory Foam Neck Pillows U-...",
@@ -4209,7 +4230,8 @@
           "seller": "HT Medical",
           "status": "ok"
         }
-      ]
+      ],
+      "resale_active": false
     },
     "B0CMW96H4V": {
       "name": "JACK SPRATT Travel Trolley suitcase set of 3 PE",
@@ -4267,7 +4289,8 @@
           "seller": "غير متوفر",
           "status": "oos"
         }
-      ]
+      ],
+      "resale_active": false
     },
     "B0DSLSCCM8": {
       "name": "Samsung Galaxy S25 Ultra AI Phone, 512GB Storage, 12GB RAM, Titanium B...",
@@ -4346,7 +4369,8 @@
           "seller": "Momo-Stores",
           "status": "ok"
         }
-      ]
+      ],
+      "resale_active": false
     }
   },
   "last_daily_summary_date": "2026-11-28"
