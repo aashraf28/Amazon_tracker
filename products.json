@@ -103,5 +103,12 @@
     "target_price": null,
     "seller": "all",
     "initial_notified": true
+  },
+  {
+    "name": "منتج أمازون (B07YYK13LF)",
+    "url": "https://www.amazon.eg/-/en/dp/B07YYK13LF",
+    "target_price": null,
+    "seller": "all",
+    "initial_notified": false
   }
 ]
