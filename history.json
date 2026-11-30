@@ -4691,6 +4691,34 @@
         }
       ],
       "resale_active": false
+    },
+    "B0CSP1Z8JN": {
+      "name": "Hikvision HIKSEMI 128GB USB 3.2 Dual Drive Type-A/Type-C Upto 150MB/s ...",
+      "url": "https://www.amazon.eg/-/en/dp/B0CSP1Z8JN",
+      "status": "ok",
+      "last_price": 899.0,
+      "last_sns_price": null,
+      "last_promo_sig": null,
+      "last_seller": "Amazon.eg",
+      "last_matching_price": 899.0,
+      "min_price": 899.0,
+      "max_price": 899.0,
+      "resale_active": false,
+      "resale_last_price": null,
+      "resale_min_price": null,
+      "resale_max_price": null,
+      "amazon_min_price": 899.0,
+      "list_price": 1199.0,
+      "records": [
+        {
+          "ts": "2026-11-30T14:27+02:00",
+          "price": 899.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        }
+      ]
     }
   },
   "last_daily_summary_date": "2026-11-29"
