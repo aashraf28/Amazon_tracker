@@ -235,8 +235,8 @@
       "name": "Xiaomi Body Fat Scale S400 Bathroom Scales with Dual Frequency Me...",
       "url": "https://www.amazon.eg/-/en/dp/B0D3P8ZP21",
       "status": "ok",
-      "last_price": 1180.0,
-      "last_matching_price": 1180.0,
+      "last_price": 1181.41,
+      "last_matching_price": 1181.41,
       "min_price": 1123.0,
       "max_price": 1307.06,
       "records": [
@@ -718,6 +718,14 @@
         {
           "ts": "2026-11-30T23:45+02:00",
           "price": 1180.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T00:00+02:00",
+          "price": 1181.41,
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
@@ -3603,9 +3611,9 @@
       "list_price": null,
       "amazon_min_price": 4447.0,
       "resale_min_price": 3357.67,
-      "resale_max_price": 3602.03,
-      "resale_last_price": 3401.91,
-      "resale_active": false
+      "resale_max_price": 3648.87,
+      "resale_last_price": 3648.87,
+      "resale_active": true
     },
     "B0GPNS62KQ": {
       "name": "Vacation Arabian Oud Whitening Deodorant 50 ml Combo pack",
@@ -3908,11 +3916,11 @@
       "name": "Samsung Galaxy S25 Ultra AI Phone, 1TB Storage, 12GB RAM, Titanium Bla...",
       "url": "https://www.amazon.eg/-/en/dp/B0DSLVQS5R",
       "status": "ok",
-      "last_price": 74299.0,
+      "last_price": 82999.0,
       "last_sns_price": null,
       "last_promo_sig": null,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 74299.0,
+      "last_matching_price": 82999.0,
       "min_price": 69999.0,
       "max_price": 83270.0,
       "amazon_min_price": 69999.0,
@@ -4248,6 +4256,14 @@
         {
           "ts": "2026-11-30T19:30+02:00",
           "price": 74299.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T00:00+02:00",
+          "price": 82999.0,
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
@@ -4824,13 +4840,13 @@
       "name": "Hikvision HIKSEMI 128GB USB 3.2 Dual Drive Type-A/Type-C Upto 150MB/s ...",
       "url": "https://www.amazon.eg/-/en/dp/B0CSP1Z8JN",
       "status": "ok",
-      "last_price": 899.0,
+      "last_price": 1071.6,
       "last_sns_price": null,
       "last_promo_sig": null,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 899.0,
+      "last_matching_price": 1071.6,
       "min_price": 899.0,
-      "max_price": 899.0,
+      "max_price": 1071.6,
       "resale_active": false,
       "resale_last_price": null,
       "resale_min_price": null,
@@ -4841,6 +4857,14 @@
         {
           "ts": "2026-11-30T14:27+02:00",
           "price": 899.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T00:00+02:00",
+          "price": 1071.6,
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
@@ -4916,11 +4940,11 @@
       "name": "NB North Bayou Movable tv wall mount - 45\" - 75\"",
       "url": "https://www.amazon.eg/-/en/dp/B08XS3D67K",
       "status": "ok",
-      "last_price": 1082.52,
+      "last_price": 1145.68,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "MaaZZaaR",
-      "last_matching_price": 1082.52,
+      "last_seller": "شركة فلسطين",
+      "last_matching_price": 1145.68,
       "min_price": 1082.52,
       "max_price": 1145.68,
       "resale_active": false,
@@ -4944,6 +4968,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "MaaZZaaR",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T00:00+02:00",
+          "price": 1145.68,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "شركة فلسطين",
           "status": "ok"
         }
       ]
