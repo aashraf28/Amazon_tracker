@@ -4124,6 +4124,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-11-30T05:01+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "resale_active": false
