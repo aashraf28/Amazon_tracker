@@ -4747,6 +4747,34 @@
           "status": "ok"
         }
       ]
+    },
+    "B0842P5GBQ": {
+      "name": "SanDisk Ultra Dual Drive Luxe USB-C 128GB - 400MB/s, USB 3.1 Gen 1",
+      "url": "https://www.amazon.eg/-/en/dp/B0842P5GBQ",
+      "status": "ok",
+      "last_price": 1660.0,
+      "last_sns_price": null,
+      "last_promo_sig": null,
+      "last_seller": "Saudi-Technology",
+      "last_matching_price": 1660.0,
+      "min_price": 1660.0,
+      "max_price": 1660.0,
+      "resale_active": false,
+      "resale_last_price": null,
+      "resale_min_price": null,
+      "resale_max_price": null,
+      "amazon_min_price": null,
+      "list_price": null,
+      "records": [
+        {
+          "ts": "2026-11-30T14:42+02:00",
+          "price": 1660.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
+        }
+      ]
     }
   },
   "last_daily_summary_date": "2026-11-29"
