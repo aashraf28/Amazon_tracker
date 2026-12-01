@@ -5311,6 +5311,14 @@
           "sns_price": null,
           "seller": "شركة فلسطين",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-02T00:00+02:00",
+          "price": 1145.68,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "شركة فلسطين",
+          "status": "ok"
         }
       ]
     }
