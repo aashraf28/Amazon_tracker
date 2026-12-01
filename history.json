@@ -1561,6 +1561,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T16:45+02:00",
+          "price": 6999.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "last_sns_price": null,
@@ -3009,14 +3017,14 @@
     "B09SKJ8RY9": {
       "name": "Bioderma Photoderm Cream SPF50+ Light Tint Sunscreen for Dry Skin, 40 ...",
       "url": "https://www.amazon.eg/-/en/dp/B09SKJ8RY9",
-      "status": "oos",
-      "last_price": 552.08,
+      "status": "ok",
+      "last_price": 842.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "غير متوفر",
+      "last_seller": "Amazon.eg",
       "last_matching_price": 552.08,
       "min_price": 552.08,
-      "max_price": 579.68,
+      "max_price": 842.0,
       "records": [
         {
           "ts": "2026-11-20T13:46+02:00",
@@ -3161,6 +3169,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-01T16:45+02:00",
+          "price": 842.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "list_price": 999.0,
