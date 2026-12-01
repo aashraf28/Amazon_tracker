@@ -4351,6 +4351,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T12:00+02:00",
+          "price": 82999.0,
+          "resale_price": 70430.85,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": true,
@@ -5130,6 +5138,14 @@
         },
         {
           "ts": "2026-12-01T00:00+02:00",
+          "price": 1145.68,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "شركة فلسطين",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T12:00+02:00",
           "price": 1145.68,
           "resale_price": null,
           "sns_price": null,
