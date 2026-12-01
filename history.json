@@ -5115,6 +5115,14 @@
           "sns_price": null,
           "seller": "Saudi-Technology",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T14:56+02:00",
+          "price": 1660.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
         }
       ]
     },
