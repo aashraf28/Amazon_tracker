@@ -3308,7 +3308,10 @@
       ],
       "list_price": 1689.0,
       "amazon_min_price": 999.0,
-      "resale_active": false
+      "resale_active": true,
+      "resale_last_price": 830.43,
+      "resale_min_price": 830.43,
+      "resale_max_price": 830.43
     },
     "B0F3JWFL56": {
       "name": "XIAOMI TV Box S 3rd Gen EU – 4K UHD Streaming Media Player, Dolby Atmo...",
@@ -4334,7 +4337,10 @@
           "status": "ok"
         }
       ],
-      "resale_active": false
+      "resale_active": true,
+      "resale_last_price": 70430.85,
+      "resale_min_price": 70430.85,
+      "resale_max_price": 70430.85
     },
     "B091NY3ZZP": {
       "name": "Haj Arafa Cardamom Stone - 50 grams",
