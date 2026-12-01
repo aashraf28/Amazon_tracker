@@ -2190,7 +2190,7 @@
       "status": "ok",
       "last_price": 70750.0,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 63675.0,
+      "last_matching_price": 70750.0,
       "min_price": 70750.0,
       "max_price": 75500.0,
       "records": [
@@ -3297,11 +3297,11 @@
     "B0F3JWFL56": {
       "name": "XIAOMI TV Box S 3rd Gen EU – 4K UHD Streaming Media Player, Dolby Atmo...",
       "url": "https://www.amazon.eg/-/en/dp/B0F3JWFL56",
-      "status": "ok",
+      "status": "oos",
       "last_price": 3919.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Premium-eg",
+      "last_seller": "غير متوفر",
       "last_matching_price": 3919.0,
       "min_price": 3919.0,
       "max_price": 4464.0,
@@ -3638,6 +3638,14 @@
           "sns_price": null,
           "seller": "Premium-eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T04:00+02:00",
+          "price": null,
+          "resale_price": 3648.87,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "list_price": 4447.0,
@@ -4980,6 +4988,14 @@
         },
         {
           "ts": "2026-11-30T16:00+02:00",
+          "price": 949.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-01T04:00+02:00",
           "price": 949.0,
           "resale_price": null,
           "sns_price": null,
