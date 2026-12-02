@@ -3396,7 +3396,7 @@
       ],
       "list_price": 1689.0,
       "amazon_min_price": 999.0,
-      "resale_active": false,
+      "resale_active": true,
       "resale_last_price": 830.43,
       "resale_min_price": 830.43,
       "resale_max_price": 830.43
@@ -5195,6 +5195,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-02T03:00+02:00",
+          "price": 1126.89,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ]
     },
@@ -5286,6 +5294,14 @@
         },
         {
           "ts": "2026-12-01T14:56+02:00",
+          "price": 1660.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-02T03:00+02:00",
           "price": 1660.0,
           "resale_price": null,
           "sns_price": null,
