@@ -3536,6 +3536,14 @@
           "sns_price": null,
           "seller": "Live Online1",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-03T03:45+02:00",
+          "price": 1601.11,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Live Online1",
+          "status": "ok"
         }
       ],
       "list_price": 1689.0,
@@ -4255,6 +4263,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-03T03:45+02:00",
+          "price": 7859.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": false
@@ -4859,6 +4875,14 @@
         },
         {
           "ts": "2026-12-02T15:45+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-03T03:45+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
