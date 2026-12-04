@@ -3752,11 +3752,19 @@
           "sns_price": null,
           "seller": "Live Online1",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-04T15:45+02:00",
+          "price": 1601.11,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Live Online1",
+          "status": "ok"
         }
       ],
       "list_price": 1689.0,
       "amazon_min_price": 999.0,
-      "resale_active": true,
+      "resale_active": false,
       "resale_last_price": 836.61,
       "resale_min_price": 830.43,
       "resale_max_price": 836.61
@@ -5203,6 +5211,14 @@
         },
         {
           "ts": "2026-12-04T03:45+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-04T15:45+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
