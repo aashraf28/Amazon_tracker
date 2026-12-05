@@ -4289,6 +4289,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-05T05:31+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "list_price": 4447.0,
@@ -4679,11 +4687,11 @@
       "name": "Samsung Galaxy S25 Ultra AI Phone, 1TB Storage, 12GB RAM, Titanium Bla...",
       "url": "https://www.amazon.eg/-/en/dp/B0DSLVQS5R",
       "status": "ok",
-      "last_price": 82999.0,
+      "last_price": 83270.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Amazon.eg",
-      "last_matching_price": 82999.0,
+      "last_seller": "Souq.Store",
+      "last_matching_price": 83270.0,
       "min_price": 69999.0,
       "max_price": 83270.0,
       "amazon_min_price": 69999.0,
@@ -5150,6 +5158,14 @@
           "resale_price": 70430.85,
           "sns_price": null,
           "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-05T05:31+02:00",
+          "price": 83270.0,
+          "resale_price": 70430.85,
+          "sns_price": null,
+          "seller": "Souq.Store",
           "status": "ok"
         }
       ],
