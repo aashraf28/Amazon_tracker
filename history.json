@@ -4561,11 +4561,11 @@
       "name": "Mienta - Kitchen Machine - 1900W- 8L- Titan - KM38532A",
       "url": "https://www.amazon.eg/-/en/dp/B0GSCJMXBC",
       "status": "ok",
-      "last_price": 7899.13,
+      "last_price": 7859.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Amazon.eg",
-      "last_matching_price": 7899.13,
+      "last_seller": "EL Mostafa",
+      "last_matching_price": 7859.0,
       "min_price": 7109.0,
       "max_price": 7899.13,
       "amazon_min_price": 7109.0,
@@ -4822,6 +4822,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-05T23:15+02:00",
+          "price": 7859.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "EL Mostafa",
           "status": "ok"
         }
       ],
@@ -5950,6 +5958,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-05T23:15+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "resale_active": false
@@ -6245,7 +6261,7 @@
       "last_matching_price": 1111.0,
       "min_price": 899.0,
       "max_price": 1126.89,
-      "resale_active": true,
+      "resale_active": false,
       "resale_last_price": 770.78,
       "resale_min_price": 770.78,
       "resale_max_price": 770.78,
