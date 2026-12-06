@@ -5353,7 +5353,7 @@
           "status": "ok"
         }
       ],
-      "resale_active": false,
+      "resale_active": true,
       "resale_last_price": 70083.9,
       "resale_min_price": 70083.9,
       "resale_max_price": 70430.85
