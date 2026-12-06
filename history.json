@@ -1597,6 +1597,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-06T21:00+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "last_sns_price": null,
@@ -2374,6 +2382,14 @@
         },
         {
           "ts": "2026-12-06T08:46+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-06T21:00+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
@@ -7059,5 +7075,5 @@
       ]
     }
   },
-  "last_daily_summary_date": "2026-12-05"
+  "last_daily_summary_date": "2026-12-06"
 }
