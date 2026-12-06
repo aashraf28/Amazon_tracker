@@ -4032,6 +4032,14 @@
           "sns_price": null,
           "seller": "Live Online1",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-06T14:15+02:00",
+          "price": 1799.0,
+          "resale_price": 842.79,
+          "sns_price": null,
+          "seller": "Live Online1",
+          "status": "ok"
         }
       ],
       "list_price": 1689.0,
