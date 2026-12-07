@@ -1628,9 +1628,9 @@
       "list_price": 65500.0,
       "amazon_min_price": 59849.0,
       "resale_min_price": 51083.79,
-      "resale_max_price": 51083.79,
-      "resale_last_price": 51083.79,
-      "resale_active": false
+      "resale_max_price": 51321.94,
+      "resale_last_price": 51321.94,
+      "resale_active": true
     },
     "B0F87FWH3V": {
       "name": "Imou Smart Lock K1 Golden Door Lock, Security System for Home, Keyless...",
@@ -3089,9 +3089,9 @@
       "list_price": 79300.0,
       "amazon_min_price": 70750.0,
       "resale_min_price": 63675.0,
-      "resale_max_price": 63675.0,
-      "resale_last_price": 63675.0,
-      "resale_active": false
+      "resale_max_price": 65160.23,
+      "resale_last_price": 65160.23,
+      "resale_active": true
     },
     "B0B5XGM32Z": {
       "name": "Nescafe Gold Dark Roast Instant Coffee Jar 190g",
