@@ -7186,11 +7186,11 @@
       "name": "NB North Bayou Movable tv wall mount - 45\" - 75\"",
       "url": "https://www.amazon.eg/-/en/dp/B08XS3D67K",
       "status": "ok",
-      "last_price": 1175.0,
+      "last_price": 1155.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "شركة فلسطين",
-      "last_matching_price": 1175.0,
+      "last_seller": "MaaZZaaR",
+      "last_matching_price": 1155.0,
       "min_price": 1082.52,
       "max_price": 1175.0,
       "resale_active": false,
@@ -7342,6 +7342,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "شركة فلسطين",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-07T16:30+02:00",
+          "price": 1155.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "MaaZZaaR",
           "status": "ok"
         }
       ]
