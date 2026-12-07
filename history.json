@@ -6765,7 +6765,7 @@
       "last_matching_price": 1111.0,
       "min_price": 899.0,
       "max_price": 1126.89,
-      "resale_active": true,
+      "resale_active": false,
       "resale_last_price": 770.78,
       "resale_min_price": 770.78,
       "resale_max_price": 770.78,
