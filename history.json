@@ -7231,6 +7231,14 @@
           "sns_price": null,
           "seller": "MaaZZaaR",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-07T10:00+02:00",
+          "price": 1155.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "MaaZZaaR",
+          "status": "ok"
         }
       ]
     }
