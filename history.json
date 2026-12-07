@@ -1630,7 +1630,7 @@
       "resale_min_price": 51083.79,
       "resale_max_price": 51321.94,
       "resale_last_price": 51321.94,
-      "resale_active": true
+      "resale_active": false
     },
     "B0F87FWH3V": {
       "name": "Imou Smart Lock K1 Golden Door Lock, Security System for Home, Keyless...",
@@ -7094,6 +7094,14 @@
         },
         {
           "ts": "2026-12-06T23:30+02:00",
+          "price": 1620.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-07T11:30+02:00",
           "price": 1620.0,
           "resale_price": null,
           "sns_price": null,
