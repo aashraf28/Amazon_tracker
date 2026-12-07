@@ -3091,7 +3091,7 @@
       "resale_min_price": 63675.0,
       "resale_max_price": 65160.23,
       "resale_last_price": 65160.23,
-      "resale_active": true
+      "resale_active": false
     },
     "B0B5XGM32Z": {
       "name": "Nescafe Gold Dark Roast Instant Coffee Jar 190g",
@@ -4785,11 +4785,11 @@
       "name": "Mienta - Kitchen Machine - 1900W- 8L- Titan - KM38532A",
       "url": "https://www.amazon.eg/-/en/dp/B0GSCJMXBC",
       "status": "ok",
-      "last_price": 7859.0,
+      "last_price": 7945.83,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "EL Mostafa",
-      "last_matching_price": 7859.0,
+      "last_seller": "Amazon.eg",
+      "last_matching_price": 7945.83,
       "min_price": 7109.0,
       "max_price": 7945.83,
       "amazon_min_price": 7109.0,
@@ -5110,6 +5110,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "EL Mostafa",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-07T13:00+02:00",
+          "price": 7945.83,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
           "status": "ok"
         }
       ],
