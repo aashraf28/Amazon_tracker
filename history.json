@@ -5792,6 +5792,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-07T04:00+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "resale_active": false
@@ -6826,6 +6834,14 @@
         },
         {
           "ts": "2026-12-06T16:00+02:00",
+          "price": 949.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-07T04:00+02:00",
           "price": 949.0,
           "resale_price": null,
           "sns_price": null,
