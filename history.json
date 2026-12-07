@@ -4160,6 +4160,14 @@
           "sns_price": null,
           "seller": "Live Online1",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-07T16:00+02:00",
+          "price": 1699.0,
+          "resale_price": 848.97,
+          "sns_price": null,
+          "seller": "Live Online1",
+          "status": "ok"
         }
       ],
       "list_price": 1689.0,
@@ -5896,6 +5904,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-07T16:00+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "resale_active": false
@@ -6970,6 +6986,14 @@
         },
         {
           "ts": "2026-12-07T04:00+02:00",
+          "price": 949.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-07T16:00+02:00",
           "price": 949.0,
           "resale_price": null,
           "sns_price": null,
