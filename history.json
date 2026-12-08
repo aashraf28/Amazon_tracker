@@ -235,8 +235,8 @@
       "name": "Xiaomi Body Fat Scale S400 Bathroom Scales with Dual Frequency Me...",
       "url": "https://www.amazon.eg/-/en/dp/B0D3P8ZP21",
       "status": "ok",
-      "last_price": 1160.97,
-      "last_matching_price": 1160.97,
+      "last_price": 1160.99,
+      "last_matching_price": 1160.99,
       "min_price": 1123.0,
       "max_price": 1307.06,
       "records": [
@@ -942,6 +942,14 @@
         {
           "ts": "2026-12-07T19:44+02:00",
           "price": 1160.97,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-08T03:45+02:00",
+          "price": 1160.99,
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
@@ -6960,6 +6968,14 @@
           "ts": "2026-12-07T15:45+02:00",
           "price": 1111.0,
           "resale_price": 770.78,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-08T03:45+02:00",
+          "price": 1111.0,
+          "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
