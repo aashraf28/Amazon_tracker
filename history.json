@@ -3147,7 +3147,7 @@
       "resale_min_price": 63675.0,
       "resale_max_price": 65160.23,
       "resale_last_price": 65160.23,
-      "resale_active": false
+      "resale_active": true
     },
     "B0B5XGM32Z": {
       "name": "Nescafe Gold Dark Roast Instant Coffee Jar 190g",
@@ -3900,6 +3900,14 @@
         },
         {
           "ts": "2026-12-07T17:00+02:00",
+          "price": 946.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-08T05:00+02:00",
           "price": 946.0,
           "resale_price": null,
           "sns_price": null,
