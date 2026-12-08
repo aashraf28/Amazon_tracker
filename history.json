@@ -6184,13 +6184,13 @@
       "name": "WiWU Wi-G008 Essen 30W GaN Charger Set with USB-C Cable - White",
       "url": "https://www.amazon.eg/-/en/dp/B0FRN8J85X",
       "status": "ok",
-      "last_price": 325.51,
+      "last_price": 649.0,
       "last_sns_price": null,
       "last_promo_sig": null,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 325.51,
+      "last_matching_price": 649.0,
       "min_price": 249.0,
-      "max_price": 325.51,
+      "max_price": 649.0,
       "amazon_min_price": 249.0,
       "list_price": 499.0,
       "records": [
@@ -6412,6 +6412,14 @@
         {
           "ts": "2026-12-08T17:45+02:00",
           "price": 325.51,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-08T21:01+02:00",
+          "price": 649.0,
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
@@ -7739,5 +7747,5 @@
       ]
     }
   },
-  "last_daily_summary_date": "2026-12-07"
+  "last_daily_summary_date": "2026-12-08"
 }
