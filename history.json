@@ -993,7 +993,10 @@
       "last_promo_sig": null,
       "list_price": 1699.0,
       "amazon_min_price": 1127.0,
-      "resale_active": false
+      "resale_active": true,
+      "resale_last_price": 976.27,
+      "resale_min_price": 976.27,
+      "resale_max_price": 976.27
     },
     "B0CH8SQXH6": {
       "name": "Bubblzz Love in Bali Splash",
@@ -7746,6 +7749,14 @@
         },
         {
           "ts": "2026-12-08T09:30+02:00",
+          "price": 1175.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "شركة فلسطين",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-08T21:31+02:00",
           "price": 1175.0,
           "resale_price": null,
           "sns_price": null,
