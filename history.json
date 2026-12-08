@@ -5846,15 +5846,15 @@
     "B08WJJPJBF": {
       "name": "Queen food cling film with cutter",
       "url": "https://www.amazon.eg/-/en/dp/B08WJJPJBF",
-      "status": "oos",
-      "last_price": null,
+      "status": "ok",
+      "last_price": 302.3,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "غير متوفر",
+      "last_seller": "Amazon.eg",
       "last_matching_price": null,
-      "min_price": null,
-      "max_price": null,
-      "amazon_min_price": null,
+      "min_price": 302.3,
+      "max_price": 302.3,
+      "amazon_min_price": 302.3,
       "list_price": null,
       "records": [
         {
@@ -6056,6 +6056,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-08T09:15+02:00",
+          "price": 302.3,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": false
