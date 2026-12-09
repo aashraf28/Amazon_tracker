@@ -4932,6 +4932,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-09T12:45+02:00",
+          "price": null,
+          "resale_price": 3742.56,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "list_price": 4447.0,
