@@ -6298,6 +6298,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-10T14:15+02:00",
+          "price": 82929.71,
+          "resale_price": 69736.95,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": true,
