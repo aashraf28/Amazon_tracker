@@ -5602,6 +5602,14 @@
           "sns_price": null,
           "seller": "EL Mostafa",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-10T03:30+02:00",
+          "price": 7859.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "EL Mostafa",
+          "status": "ok"
         }
       ],
       "resale_active": false
