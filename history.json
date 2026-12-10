@@ -5738,11 +5738,11 @@
       "name": "Samsung Galaxy S25 Ultra AI Phone, 1TB Storage, 12GB RAM, Titanium Bla...",
       "url": "https://www.amazon.eg/-/en/dp/B0DSLVQS5R",
       "status": "ok",
-      "last_price": 82929.14,
+      "last_price": 82928.71,
       "last_sns_price": null,
       "last_promo_sig": null,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 82929.14,
+      "last_matching_price": 82928.71,
       "min_price": 69999.0,
       "max_price": 83270.0,
       "amazon_min_price": 69999.0,
@@ -6342,6 +6342,14 @@
         {
           "ts": "2026-12-10T19:15+02:00",
           "price": 82929.14,
+          "resale_price": 69736.95,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-10T19:30+02:00",
+          "price": 82928.71,
           "resale_price": 69736.95,
           "sns_price": null,
           "seller": "Amazon.eg",
