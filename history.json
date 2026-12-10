@@ -4599,7 +4599,7 @@
       ],
       "list_price": 1689.0,
       "amazon_min_price": 999.0,
-      "resale_active": true,
+      "resale_active": false,
       "resale_last_price": 855.15,
       "resale_min_price": 830.43,
       "resale_max_price": 855.15
