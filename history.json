@@ -7299,6 +7299,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-11T23:00+02:00",
+          "price": 249.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": false
@@ -8444,7 +8452,7 @@
       "last_price": 1620.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Elbadr-market",
+      "last_seller": "Saudi-Technology",
       "last_matching_price": 1620.0,
       "min_price": 1620.0,
       "max_price": 1660.0,
@@ -8685,6 +8693,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Elbadr-market",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-11T23:00+02:00",
+          "price": 1620.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
           "status": "ok"
         }
       ]
