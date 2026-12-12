@@ -1217,7 +1217,7 @@
       "last_promo_sig": null,
       "list_price": 1699.0,
       "amazon_min_price": 1127.0,
-      "resale_active": true,
+      "resale_active": false,
       "resale_last_price": 1045.89,
       "resale_min_price": 976.27,
       "resale_max_price": 1045.89
