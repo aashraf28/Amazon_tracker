@@ -7899,6 +7899,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-14T11:00+02:00",
+          "price": 249.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": false
@@ -9513,6 +9521,14 @@
         },
         {
           "ts": "2026-12-13T23:00+02:00",
+          "price": 1620.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-14T11:00+02:00",
           "price": 1620.0,
           "resale_price": null,
           "sns_price": null,
