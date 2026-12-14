@@ -8384,11 +8384,11 @@
     "B0DSLSCCM8": {
       "name": "Samsung Galaxy S25 Ultra AI Phone, 512GB Storage, 12GB RAM, Titanium B...",
       "url": "https://www.amazon.eg/-/en/dp/B0DSLSCCM8",
-      "status": "oos",
+      "status": "ok",
       "last_price": 72999.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "غير متوفر",
+      "last_seller": "Amazon.eg",
       "last_matching_price": 72999.0,
       "min_price": 67999.0,
       "max_price": 74770.0,
@@ -8801,6 +8801,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-14T22:45+02:00",
+          "price": 72999.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": false
@@ -9345,12 +9353,12 @@
       "name": "SanDisk Ultra Dual Drive Luxe USB-C 128GB - 400MB/s, USB 3.1 Gen 1",
       "url": "https://www.amazon.eg/-/en/dp/B0842P5GBQ",
       "status": "ok",
-      "last_price": 1620.0,
+      "last_price": 1599.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Elbadr-market",
-      "last_matching_price": 1620.0,
-      "min_price": 1620.0,
+      "last_seller": "Compu-Store_Egy",
+      "last_matching_price": 1599.0,
+      "min_price": 1599.0,
       "max_price": 1660.0,
       "resale_active": false,
       "resale_last_price": null,
@@ -9677,6 +9685,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Elbadr-market",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-14T22:45+02:00",
+          "price": 1599.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Compu-Store_Egy",
           "status": "ok"
         }
       ]
