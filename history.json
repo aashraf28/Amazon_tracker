@@ -5932,6 +5932,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-15T12:45+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "list_price": 4447.0,
@@ -7396,7 +7404,7 @@
           "status": "ok"
         }
       ],
-      "resale_active": true,
+      "resale_active": false,
       "resale_last_price": 69390.0,
       "resale_min_price": 69390.0,
       "resale_max_price": 70430.85
