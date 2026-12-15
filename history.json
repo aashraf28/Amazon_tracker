@@ -235,8 +235,8 @@
       "name": "Xiaomi Body Fat Scale S400 Bathroom Scales with Dual Frequency Me...",
       "url": "https://www.amazon.eg/-/en/dp/B0D3P8ZP21",
       "status": "ok",
-      "last_price": 1303.9,
-      "last_matching_price": 1303.9,
+      "last_price": 1295.0,
+      "last_matching_price": 1295.0,
       "min_price": 1123.0,
       "max_price": 1307.06,
       "records": [
@@ -1306,9 +1306,17 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-15T17:16+02:00",
+          "price": 1295.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Go beauty",
+          "status": "ok"
         }
       ],
-      "last_seller": "Amazon.eg",
+      "last_seller": "Go beauty",
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 1699.0,
@@ -8552,11 +8560,11 @@
     "B0DSLSCCM8": {
       "name": "Samsung Galaxy S25 Ultra AI Phone, 512GB Storage, 12GB RAM, Titanium B...",
       "url": "https://www.amazon.eg/-/en/dp/B0DSLSCCM8",
-      "status": "oos",
+      "status": "ok",
       "last_price": 72999.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "غير متوفر",
+      "last_seller": "Amazon.eg",
       "last_matching_price": 72999.0,
       "min_price": 67999.0,
       "max_price": 74770.0,
@@ -9009,6 +9017,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-15T17:16+02:00",
+          "price": 72999.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": false
