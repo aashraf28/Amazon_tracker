@@ -2136,6 +2136,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-15T21:45+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "last_sns_price": null,
@@ -3201,6 +3209,14 @@
         },
         {
           "ts": "2026-12-15T09:45+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-15T21:45+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
@@ -6123,11 +6139,11 @@
     "B0GSCJMXBC": {
       "name": "Mienta - Kitchen Machine - 1900W- 8L- Titan - KM38532A",
       "url": "https://www.amazon.eg/-/en/dp/B0GSCJMXBC",
-      "status": "oos",
+      "status": "ok",
       "last_price": 7859.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "غير متوفر",
+      "last_seller": "Amazon.eg",
       "last_matching_price": 7859.0,
       "min_price": 7109.0,
       "max_price": 7945.83,
@@ -6690,6 +6706,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-15T21:45+02:00",
+          "price": 7859.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "resale_active": false
@@ -6698,11 +6722,11 @@
       "name": "Samsung Galaxy S25 Ultra AI Phone, 1TB Storage, 12GB RAM, Titanium Bla...",
       "url": "https://www.amazon.eg/-/en/dp/B0DSLVQS5R",
       "status": "ok",
-      "last_price": 82800.0,
+      "last_price": 82829.76,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Souq.Store",
-      "last_matching_price": 82800.0,
+      "last_seller": "Amazon.eg",
+      "last_matching_price": 82829.76,
       "min_price": 69999.0,
       "max_price": 83270.0,
       "amazon_min_price": 69999.0,
@@ -7473,6 +7497,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Souq.Store",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-15T21:45+02:00",
+          "price": 82829.76,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
           "status": "ok"
         }
       ],
@@ -9642,6 +9674,14 @@
           "sns_price": null,
           "seller": "Accessories Egypt",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-15T21:45+02:00",
+          "price": 925.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Accessories Egypt",
+          "status": "ok"
         }
       ]
     },
@@ -10293,6 +10333,14 @@
         },
         {
           "ts": "2026-12-15T09:45+02:00",
+          "price": 1175.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "شركة فلسطين",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-15T21:45+02:00",
           "price": 1175.0,
           "resale_price": null,
           "sns_price": null,
