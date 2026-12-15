@@ -6140,13 +6140,13 @@
       "name": "Mienta - Kitchen Machine - 1900W- 8L- Titan - KM38532A",
       "url": "https://www.amazon.eg/-/en/dp/B0GSCJMXBC",
       "status": "ok",
-      "last_price": 7859.0,
+      "last_price": 7999.0,
       "last_sns_price": null,
       "last_promo_sig": null,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 7859.0,
+      "last_matching_price": 7999.0,
       "min_price": 7109.0,
-      "max_price": 7945.83,
+      "max_price": 7999.0,
       "amazon_min_price": 7109.0,
       "list_price": 8130.66,
       "records": [
@@ -6710,6 +6710,14 @@
         {
           "ts": "2026-12-15T21:45+02:00",
           "price": 7859.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-15T21:56+02:00",
+          "price": 7999.0,
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
