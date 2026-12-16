@@ -10342,6 +10342,14 @@
           "sns_price": null,
           "seller": "Compu-Store_Egy",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-16T22:46+02:00",
+          "price": 1599.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Compu-Store_Egy",
+          "status": "ok"
         }
       ]
     },
