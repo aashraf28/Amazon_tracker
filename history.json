@@ -8829,7 +8829,10 @@
           "status": "ok"
         }
       ],
-      "resale_active": false
+      "resale_active": true,
+      "resale_last_price": 224.1,
+      "resale_min_price": 224.1,
+      "resale_max_price": 224.1
     },
     "B0DG333V2K": {
       "name": "Max Comfort Travel Neck - 1 Piece American Memory Foam Neck Pillows U-...",
