@@ -2288,6 +2288,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-19T09:45+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "last_sns_price": null,
@@ -3465,6 +3473,14 @@
         },
         {
           "ts": "2026-12-18T21:45+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-19T09:45+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
@@ -10637,6 +10653,14 @@
           "sns_price": null,
           "seller": "Accessories Egypt",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-19T09:45+02:00",
+          "price": 925.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Accessories Egypt",
+          "status": "ok"
         }
       ]
     },
@@ -11416,6 +11440,14 @@
         },
         {
           "ts": "2026-12-18T21:45+02:00",
+          "price": 1175.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "شركة فلسطين",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-19T09:45+02:00",
           "price": 1175.0,
           "resale_price": null,
           "sns_price": null,
