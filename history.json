@@ -3791,10 +3791,10 @@
       "name": "Samsung Galaxy S26 Ultra AI Phone, 256GB Storage, 12GB RAM, Customized...",
       "url": "https://www.amazon.eg/-/en/dp/B0GQBNZCFM",
       "status": "ok",
-      "last_price": 69999.0,
+      "last_price": 69927.24,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 69999.0,
-      "min_price": 69999.0,
+      "last_matching_price": 69927.24,
+      "min_price": 69927.24,
       "max_price": 75500.0,
       "records": [
         {
@@ -4389,12 +4389,20 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-20T00:15+02:00",
+          "price": 69927.24,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 79300.0,
-      "amazon_min_price": 69999.0,
+      "amazon_min_price": 69927.24,
       "resale_min_price": 63675.0,
       "resale_max_price": 65160.23,
       "resale_last_price": 65160.23,
@@ -9564,11 +9572,11 @@
       "name": "Samsung Galaxy S25 Ultra AI Phone, 512GB Storage, 12GB RAM, Titanium B...",
       "url": "https://www.amazon.eg/-/en/dp/B0DSLSCCM8",
       "status": "ok",
-      "last_price": 70999.0,
+      "last_price": 70888.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Amazon.eg",
-      "last_matching_price": 70999.0,
+      "last_seller": "Momo-Stores",
+      "last_matching_price": 70888.0,
       "min_price": 67999.0,
       "max_price": 74770.0,
       "amazon_min_price": 67999.0,
@@ -10123,6 +10131,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-20T00:15+02:00",
+          "price": 70888.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Momo-Stores",
           "status": "ok"
         }
       ],
