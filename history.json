@@ -11121,6 +11121,14 @@
           "sns_price": null,
           "seller": "Elbadr-market",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-19T12:15+02:00",
+          "price": 1650.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Elbadr-market",
+          "status": "ok"
         }
       ]
     },
