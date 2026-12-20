@@ -11119,7 +11119,7 @@
       "last_price": 1690.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Saudi-Technology",
+      "last_seller": "Elbadr-market",
       "last_matching_price": 1690.0,
       "min_price": 1599.0,
       "max_price": 1699.0,
@@ -11608,6 +11608,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-20T22:00+02:00",
+          "price": 1690.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Elbadr-market",
           "status": "ok"
         }
       ]
