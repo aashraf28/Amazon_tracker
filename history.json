@@ -10792,12 +10792,12 @@
       "name": "SanDisk USB Type-C Flash Drive - 64GB",
       "url": "https://www.amazon.eg/-/en/dp/B07YYK13LF",
       "status": "ok",
-      "last_price": 925.0,
+      "last_price": 924.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Accessories Egypt",
-      "last_matching_price": 925.0,
-      "min_price": 925.0,
+      "last_seller": "Saudi-Technology",
+      "last_matching_price": 924.0,
+      "min_price": 924.0,
       "max_price": 999.0,
       "resale_active": false,
       "resale_last_price": null,
@@ -11148,6 +11148,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Accessories Egypt",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-21T00:46+02:00",
+          "price": 924.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
           "status": "ok"
         }
       ]
