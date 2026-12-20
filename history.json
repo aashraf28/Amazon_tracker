@@ -1426,6 +1426,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-20T09:31+02:00",
+          "price": 1303.8,
+          "resale_price": 1058.09,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "last_seller": "Amazon.eg",
@@ -8734,6 +8742,14 @@
         },
         {
           "ts": "2026-12-19T21:30+02:00",
+          "price": 302.3,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-20T09:31+02:00",
           "price": 302.3,
           "resale_price": null,
           "sns_price": null,
