@@ -1458,6 +1458,14 @@
           "sns_price": null,
           "seller": "Go beauty",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-22T01:00+02:00",
+          "price": 1295.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Go beauty",
+          "status": "ok"
         }
       ],
       "last_seller": "Go beauty",
@@ -11400,6 +11408,14 @@
         },
         {
           "ts": "2026-12-21T13:00+02:00",
+          "price": 924.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-22T01:00+02:00",
           "price": 924.0,
           "resale_price": null,
           "sns_price": null,
