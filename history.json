@@ -1514,9 +1514,17 @@
           "sns_price": null,
           "seller": "Dokkan Tech",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-23T00:00+02:00",
+          "price": 1299.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Plugs and GO",
+          "status": "ok"
         }
       ],
-      "last_seller": "Dokkan Tech",
+      "last_seller": "Plugs and GO",
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 1699.0,
@@ -10247,6 +10255,14 @@
         },
         {
           "ts": "2026-12-22T12:00+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-23T00:00+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
