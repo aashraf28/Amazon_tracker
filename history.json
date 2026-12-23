@@ -12047,7 +12047,7 @@
       "last_price": 1680.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Saudi-Technology",
+      "last_seller": "goldentech",
       "last_matching_price": 1680.0,
       "min_price": 1599.0,
       "max_price": 1699.0,
@@ -12632,6 +12632,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-23T22:45+02:00",
+          "price": 1680.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "goldentech",
           "status": "ok"
         }
       ]
