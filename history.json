@@ -1554,9 +1554,17 @@
           "sns_price": null,
           "seller": "Plugs and GO",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-23T04:45+02:00",
+          "price": 1299.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Dokkan Tech",
+          "status": "ok"
         }
       ],
-      "last_seller": "Plugs and GO",
+      "last_seller": "Dokkan Tech",
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 1699.0,
@@ -11348,6 +11356,14 @@
         },
         {
           "ts": "2026-12-22T16:45+02:00",
+          "price": 1111.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-23T04:45+02:00",
           "price": 1111.0,
           "resale_price": null,
           "sns_price": null,
