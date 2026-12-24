@@ -6062,11 +6062,11 @@
       "name": "5 Tier Foldable No Assembly Storage Shelves with Wheels 28.3’’15’’63.2...",
       "url": "https://www.amazon.eg/-/en/dp/B08DXRK2H6",
       "status": "ok",
-      "last_price": 1610.0,
+      "last_price": 1609.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Live Online1",
-      "last_matching_price": 1610.0,
+      "last_seller": "Egypt_Hub",
+      "last_matching_price": 1609.0,
       "min_price": 999.0,
       "max_price": 2796.95,
       "records": [
@@ -6674,6 +6674,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Live Online1",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-25T00:15+02:00",
+          "price": 1609.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Egypt_Hub",
           "status": "ok"
         }
       ],
