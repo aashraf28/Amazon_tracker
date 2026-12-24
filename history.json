@@ -13191,6 +13191,34 @@
           "status": "ok"
         }
       ]
+    },
+    "B0CH8Q87NR": {
+      "name": "Philips Avent Natural Response Welcome Baby Gift Set – 4 Bottles, Ultr...",
+      "url": "https://www.amazon.eg/-/en/dp/B0CH8Q87NR",
+      "status": "oos",
+      "last_price": null,
+      "last_sns_price": null,
+      "last_promo_sig": null,
+      "last_seller": "غير متوفر",
+      "last_matching_price": null,
+      "min_price": null,
+      "max_price": null,
+      "resale_active": false,
+      "resale_last_price": null,
+      "resale_min_price": null,
+      "resale_max_price": null,
+      "amazon_min_price": null,
+      "list_price": null,
+      "records": [
+        {
+          "ts": "2026-12-24T13:03+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        }
+      ]
     }
   },
   "last_daily_summary_date": "2026-12-23"
