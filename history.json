@@ -1690,6 +1690,14 @@
           "sns_price": null,
           "seller": "Plugs and GO",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-25T11:30+02:00",
+          "price": 1349.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Plugs and GO",
+          "status": "ok"
         }
       ],
       "last_seller": "Plugs and GO",
