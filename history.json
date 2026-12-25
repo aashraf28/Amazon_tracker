@@ -6153,7 +6153,7 @@
       "last_price": 1598.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Egypt_Hub",
+      "last_seller": "Live Online1",
       "last_matching_price": 1598.0,
       "min_price": 999.0,
       "max_price": 2796.95,
@@ -6794,6 +6794,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Egypt_Hub",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-25T19:31+02:00",
+          "price": 1598.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Live Online1",
           "status": "ok"
         }
       ],
