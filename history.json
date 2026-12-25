@@ -6731,6 +6731,14 @@
           "sns_price": null,
           "seller": "Egypt_Hub",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-25T12:15+02:00",
+          "price": 1609.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Egypt_Hub",
+          "status": "ok"
         }
       ],
       "list_price": 1689.0,
@@ -10887,6 +10895,14 @@
         },
         {
           "ts": "2026-12-25T00:03+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-25T12:15+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
