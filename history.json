@@ -1738,9 +1738,17 @@
           "sns_price": null,
           "seller": "المخزن",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-26T01:00+02:00",
+          "price": 1399.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Plugs and GO",
+          "status": "ok"
         }
       ],
-      "last_seller": "المخزن",
+      "last_seller": "Plugs and GO",
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 1699.0,
