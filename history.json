@@ -4399,9 +4399,9 @@
       "name": "Samsung Galaxy S26 Ultra AI Phone, 256GB Storage, 12GB RAM, Customized...",
       "url": "https://www.amazon.eg/-/en/dp/B0GQBNZCFM",
       "status": "ok",
-      "last_price": 69999.0,
+      "last_price": 69926.78,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 69999.0,
+      "last_matching_price": 69926.78,
       "min_price": 69888.0,
       "max_price": 75500.0,
       "records": [
@@ -5133,12 +5133,20 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-26T01:15+02:00",
+          "price": 69926.78,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 79300.0,
-      "amazon_min_price": 69927.24,
+      "amazon_min_price": 69926.78,
       "resale_min_price": 63675.0,
       "resale_max_price": 65160.23,
       "resale_last_price": 65160.23,
@@ -11775,6 +11783,14 @@
         },
         {
           "ts": "2026-12-25T13:15+02:00",
+          "price": 70927.24,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-26T01:15+02:00",
           "price": 70927.24,
           "resale_price": null,
           "sns_price": null,
