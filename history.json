@@ -3260,6 +3260,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-25T06:00+02:00",
+          "price": 6999.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "last_sns_price": null,
@@ -6055,6 +6063,14 @@
         },
         {
           "ts": "2026-12-24T18:00+02:00",
+          "price": 946.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-25T06:00+02:00",
           "price": 946.0,
           "resale_price": null,
           "sns_price": null,
