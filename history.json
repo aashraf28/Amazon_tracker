@@ -235,8 +235,8 @@
       "name": "Xiaomi Body Fat Scale S400 Bathroom Scales with Dual Frequency Me...",
       "url": "https://www.amazon.eg/-/en/dp/B0D3P8ZP21",
       "status": "ok",
-      "last_price": 1399.0,
-      "last_matching_price": 1399.0,
+      "last_price": 1395.0,
+      "last_matching_price": 1395.0,
       "min_price": 1123.0,
       "max_price": 1400.0,
       "records": [
@@ -1754,9 +1754,17 @@
           "sns_price": null,
           "seller": "Plugs and GO",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-26T13:15+02:00",
+          "price": 1395.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Oxeev",
+          "status": "ok"
         }
       ],
-      "last_seller": "Plugs and GO",
+      "last_seller": "Oxeev",
       "last_sns_price": null,
       "last_promo_sig": null,
       "list_price": 1699.0,
@@ -5168,6 +5176,14 @@
         },
         {
           "ts": "2026-12-26T01:15+02:00",
+          "price": 69926.78,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-26T13:15+02:00",
           "price": 69926.78,
           "resale_price": null,
           "sns_price": null,
@@ -11975,6 +11991,14 @@
         },
         {
           "ts": "2026-12-26T01:15+02:00",
+          "price": 70927.24,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-26T13:15+02:00",
           "price": 70927.24,
           "resale_price": null,
           "sns_price": null,
