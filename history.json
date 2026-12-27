@@ -7211,6 +7211,14 @@
           "sns_price": null,
           "seller": "Egypt_Hub",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-27T13:00+02:00",
+          "price": 1598.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Egypt_Hub",
+          "status": "ok"
         }
       ],
       "list_price": 1689.0,
@@ -12712,11 +12720,11 @@
       "name": "SanDisk USB Type-C Flash Drive - 64GB",
       "url": "https://www.amazon.eg/-/en/dp/B07YYK13LF",
       "status": "ok",
-      "last_price": 890.0,
+      "last_price": 910.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Elbadr-market",
-      "last_matching_price": 890.0,
+      "last_seller": "Saudi-Technology",
+      "last_matching_price": 910.0,
       "min_price": 890.0,
       "max_price": 999.0,
       "resale_active": false,
@@ -13220,6 +13228,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Elbadr-market",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-27T13:00+02:00",
+          "price": 910.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Saudi-Technology",
           "status": "ok"
         }
       ]
