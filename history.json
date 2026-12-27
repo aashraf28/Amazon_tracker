@@ -10098,13 +10098,13 @@
       "name": "Queen food cling film with cutter",
       "url": "https://www.amazon.eg/-/en/dp/B08WJJPJBF",
       "status": "ok",
-      "last_price": 302.3,
+      "last_price": 312.3,
       "last_sns_price": null,
       "last_promo_sig": null,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 302.3,
+      "last_matching_price": 312.3,
       "min_price": 302.3,
-      "max_price": 302.3,
+      "max_price": 312.3,
       "amazon_min_price": 302.3,
       "list_price": null,
       "records": [
@@ -10623,6 +10623,14 @@
         {
           "ts": "2026-12-27T22:16+02:00",
           "price": 302.3,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-27T22:45+02:00",
+          "price": 312.3,
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
@@ -12856,11 +12864,11 @@
       "name": "SanDisk USB Type-C Flash Drive - 64GB",
       "url": "https://www.amazon.eg/-/en/dp/B07YYK13LF",
       "status": "ok",
-      "last_price": 910.0,
+      "last_price": 900.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Saudi-Technology",
-      "last_matching_price": 910.0,
+      "last_seller": "Elbadr-market",
+      "last_matching_price": 900.0,
       "min_price": 890.0,
       "max_price": 999.0,
       "resale_active": false,
@@ -13372,6 +13380,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Saudi-Technology",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-27T22:45+02:00",
+          "price": 900.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Elbadr-market",
           "status": "ok"
         }
       ]
