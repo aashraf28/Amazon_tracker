@@ -103,5 +103,12 @@
     "target_price": null,
     "seller": "all",
     "initial_notified": true
+  },
+  {
+    "name": "منتج أمازون (B0DGV2SVVJ)",
+    "url": "https://www.amazon.eg/-/en/dp/B0DGV2SVVJ",
+    "target_price": null,
+    "seller": "all",
+    "initial_notified": false
   }
 ]
