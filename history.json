@@ -7467,6 +7467,14 @@
           "sns_price": null,
           "seller": "Egypt_Hub",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-29T01:15+02:00",
+          "price": 1598.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Egypt_Hub",
+          "status": "ok"
         }
       ],
       "list_price": 1689.0,
