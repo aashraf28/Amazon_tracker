@@ -14883,6 +14883,34 @@
           "status": "oos"
         }
       ]
+    },
+    "B0DGV2SVVJ": {
+      "name": "WiWU Wi-U017 Jello 30W GaN USB-C Fast Wall Charger - White",
+      "url": "https://www.amazon.eg/-/en/dp/B0DGV2SVVJ",
+      "status": "ok",
+      "last_price": 220.0,
+      "last_sns_price": null,
+      "last_promo_sig": null,
+      "last_seller": "Amazon.eg",
+      "last_matching_price": 220.0,
+      "min_price": 220.0,
+      "max_price": 220.0,
+      "resale_active": false,
+      "resale_last_price": null,
+      "resale_min_price": null,
+      "resale_max_price": null,
+      "amazon_min_price": 220.0,
+      "list_price": null,
+      "records": [
+        {
+          "ts": "2026-12-29T00:03+02:00",
+          "price": 220.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        }
+      ]
     }
   },
   "last_daily_summary_date": "2026-12-28"
