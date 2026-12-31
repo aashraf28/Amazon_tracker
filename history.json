@@ -6836,6 +6836,14 @@
           "sns_price": null,
           "seller": "Amazon.eg",
           "status": "ok"
+        },
+        {
+          "ts": "2026-12-31T02:16+02:00",
+          "price": 894.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
         }
       ],
       "list_price": 999.0,
@@ -10669,6 +10677,14 @@
         },
         {
           "ts": "2026-12-30T14:15+02:00",
+          "price": 84999.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-31T02:16+02:00",
           "price": 84999.0,
           "resale_price": null,
           "sns_price": null,
@@ -15500,6 +15516,14 @@
         },
         {
           "ts": "2026-12-30T14:15+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-31T02:16+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
