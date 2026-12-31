@@ -3056,6 +3056,14 @@
           "sns_price": null,
           "seller": "غير متوفر",
           "status": "oos"
+        },
+        {
+          "ts": "2026-12-31T10:30+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
         }
       ],
       "last_sns_price": null,
@@ -4617,6 +4625,14 @@
         },
         {
           "ts": "2026-12-30T22:30+02:00",
+          "price": null,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "غير متوفر",
+          "status": "oos"
+        },
+        {
+          "ts": "2026-12-31T10:30+02:00",
           "price": null,
           "resale_price": null,
           "sns_price": null,
@@ -14344,6 +14360,14 @@
         },
         {
           "ts": "2026-12-30T22:30+02:00",
+          "price": 900.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Elbadr-market",
+          "status": "ok"
+        },
+        {
+          "ts": "2026-12-31T10:30+02:00",
           "price": 900.0,
           "resale_price": null,
           "sns_price": null,
