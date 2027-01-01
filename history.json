@@ -6373,11 +6373,11 @@
       "name": "Bioderma Photoderm Cream SPF50+ Light Tint Sunscreen for Dry Skin, 40 ...",
       "url": "https://www.amazon.eg/-/en/dp/B09SKJ8RY9",
       "status": "ok",
-      "last_price": 894.0,
+      "last_price": 866.15,
       "last_sns_price": null,
       "last_promo_sig": null,
       "last_seller": "Amazon.eg",
-      "last_matching_price": 894.0,
+      "last_matching_price": 866.15,
       "min_price": 552.08,
       "max_price": 946.0,
       "records": [
@@ -7032,6 +7032,14 @@
         {
           "ts": "2027-01-01T14:30+02:00",
           "price": 894.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2027-01-01T15:15+02:00",
+          "price": 866.15,
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
