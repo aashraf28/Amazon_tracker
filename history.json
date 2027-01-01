@@ -3860,6 +3860,14 @@
           "sns_price": null,
           "seller": "Telecom.Stores",
           "status": "ok"
+        },
+        {
+          "ts": "2027-01-02T00:00+02:00",
+          "price": 6999.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Telecom.Stores",
+          "status": "ok"
         }
       ],
       "last_sns_price": null,
@@ -5023,9 +5031,9 @@
       "name": "Samsung Galaxy S26 Ultra AI Phone, 256GB Storage, 12GB RAM, Customized...",
       "url": "https://www.amazon.eg/-/en/dp/B0GQBNZCFM",
       "status": "ok",
-      "last_price": 69888.0,
-      "last_seller": "Momo-Stores",
-      "last_matching_price": 69888.0,
+      "last_price": 69925.11,
+      "last_seller": "Amazon.eg",
+      "last_matching_price": 69925.11,
       "min_price": 69888.0,
       "max_price": 75500.0,
       "records": [
@@ -5916,6 +5924,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Momo-Stores",
+          "status": "ok"
+        },
+        {
+          "ts": "2027-01-02T00:00+02:00",
+          "price": 69925.11,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
           "status": "ok"
         }
       ],
@@ -14200,12 +14216,12 @@
       "name": "SanDisk USB Type-C Flash Drive - 64GB",
       "url": "https://www.amazon.eg/-/en/dp/B07YYK13LF",
       "status": "ok",
-      "last_price": 890.0,
+      "last_price": 854.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Elbadr-market",
-      "last_matching_price": 890.0,
-      "min_price": 890.0,
+      "last_seller": "toptech2_egy",
+      "last_matching_price": 854.0,
+      "min_price": 854.0,
       "max_price": 999.0,
       "resale_active": false,
       "resale_last_price": null,
@@ -14876,6 +14892,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Elbadr-market",
+          "status": "ok"
+        },
+        {
+          "ts": "2027-01-02T00:00+02:00",
+          "price": 854.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "toptech2_egy",
           "status": "ok"
         }
       ]
@@ -16216,6 +16240,14 @@
         },
         {
           "ts": "2027-01-01T12:00+02:00",
+          "price": 445.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2027-01-02T00:00+02:00",
           "price": 445.0,
           "resale_price": null,
           "sns_price": null,
