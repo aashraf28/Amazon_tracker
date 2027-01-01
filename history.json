@@ -8967,7 +8967,7 @@
       "last_price": 7990.0,
       "last_sns_price": null,
       "last_promo_sig": null,
-      "last_seller": "Amazon.eg",
+      "last_seller": "Barakat Stores 1",
       "last_matching_price": 7990.0,
       "min_price": 7109.0,
       "max_price": 7999.0,
@@ -9905,6 +9905,14 @@
           "resale_price": null,
           "sns_price": null,
           "seller": "Amazon.eg",
+          "status": "ok"
+        },
+        {
+          "ts": "2027-01-01T11:00+02:00",
+          "price": 7990.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Barakat Stores 1",
           "status": "ok"
         }
       ],
