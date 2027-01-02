@@ -8123,6 +8123,14 @@
           "sns_price": null,
           "seller": "Live Online1",
           "status": "ok"
+        },
+        {
+          "ts": "2027-01-02T15:01+02:00",
+          "price": 1799.0,
+          "resale_price": null,
+          "sns_price": null,
+          "seller": "Live Online1",
+          "status": "ok"
         }
       ],
       "list_price": 1689.0,
@@ -9034,8 +9042,8 @@
       "amazon_min_price": 4447.0,
       "resale_min_price": 3357.67,
       "resale_max_price": 3836.25,
-      "resale_last_price": 3836.25,
-      "resale_active": false
+      "resale_last_price": 3667.37,
+      "resale_active": true
     },
     "B0GPNS62KQ": {
       "name": "Vacation Arabian Oud Whitening Deodorant 50 ml Combo pack",
